@@ -1,8 +1,8 @@
 {
-  "generatedAtUtc": "2026-12-04T10:58:42.125Z",
-  "generatedAtPht": "Friday 04 December 2026 at 06:58 pm GMT+8",
+  "generatedAtUtc": "2026-12-07T03:09:46.091Z",
+  "generatedAtPht": "Monday 07 December 2026 at 11:09 am GMT+8",
   "awardsChecked": 19,
-  "pagesChanged": 3,
+  "pagesChanged": 1,
   "pagesUnavailable": 4,
   "scans": [
     {
@@ -21,7 +21,7 @@
       "changed": false,
       "firstScan": false,
       "hash": "ae0b26c68939e8214056c2517af3b5091f1c674c8aef5f1e1fbab7804a78829b",
-      "checkedAtUtc": "2026-12-04T10:58:18.488Z",
+      "checkedAtUtc": "2026-12-07T03:09:18.452Z",
       "pageTitle": "Just a moment...",
       "dateSignals": []
     },
@@ -41,7 +41,7 @@
       "changed": false,
       "firstScan": false,
       "hash": "9182873e9836fb6e485fc956b98520e8563cbc050089ff9fa3c756151a5d46e1",
-      "checkedAtUtc": "2026-12-04T10:58:19.303Z",
+      "checkedAtUtc": "2026-12-07T03:09:18.919Z",
       "pageTitle": "Canberra Women in Business Awards &#8211; Canberra Women in Business",
       "dateSignals": []
     },
@@ -61,7 +61,7 @@
       "changed": false,
       "firstScan": false,
       "hash": "dfb21d40ad8023ddaa6b1e5304f875988d134b8af76f6fe019a3f261b8e1a22c",
-      "checkedAtUtc": "2026-12-04T10:58:20.325Z",
+      "checkedAtUtc": "2026-12-07T03:09:26.454Z",
       "pageTitle": "Trades Champions - Precedent Productions",
       "dateSignals": [
         "27 June 2026"
@@ -83,7 +83,7 @@
       "changed": false,
       "firstScan": false,
       "hash": "c684e4daf3ecc0e9a8ada30e4991c42a069dfacbf6e5f1930c2612bd9c6575a3",
-      "checkedAtUtc": "2026-12-04T10:58:22.410Z",
+      "checkedAtUtc": "2026-12-07T03:09:28.053Z",
       "pageTitle": "Nominations - Women in Industry",
       "dateSignals": []
     },
@@ -103,7 +103,7 @@
       "changed": false,
       "firstScan": false,
       "hash": "5f5d3a8395db941769c6c0bd183db1a45998a63bc7a129219cc6eb9e4c5a3996",
-      "checkedAtUtc": "2026-12-04T10:58:23.402Z",
+      "checkedAtUtc": "2026-12-07T03:09:29.564Z",
       "pageTitle": "Award Categories | AIRAH Awards",
       "dateSignals": []
     },
@@ -123,7 +123,7 @@
       "changed": false,
       "firstScan": false,
       "hash": "e568e989c079c3a0cf120dad7fcb9cee293516e818de23ca95f2d1174a4ed8fd",
-      "checkedAtUtc": "2026-12-04T10:58:24.812Z",
+      "checkedAtUtc": "2026-12-07T03:09:30.273Z",
       "pageTitle": "Excellence Awards 2026: People Awards entry handbook | Engineers Australia",
       "dateSignals": []
     },
@@ -142,8 +142,8 @@
       "status": 200,
       "changed": true,
       "firstScan": false,
-      "hash": "13fb396d8ac021ec853528cabb3ceefea3ce013f34c280db0df316ca96f73efb",
-      "checkedAtUtc": "2026-12-04T10:58:25.300Z",
+      "hash": "396d0f754b5ad1cef335d1026f381318eb036187189fa7f8a55f4a94b0455dbd",
+      "checkedAtUtc": "2026-12-07T03:09:31.138Z",
       "pageTitle": "Smart Energy Excellence Awards 2026 Celebrates Industry Leaders at Gala Dinner in Sydney - Smart Energy Council",
       "dateSignals": []
     },
@@ -163,7 +163,7 @@
       "changed": false,
       "firstScan": false,
       "hash": "8c291d03f3fbea3ab2cb6cf403f9a2aa5a832bbf4ab633361a1e70e8d5d6a80e",
-      "checkedAtUtc": "2026-12-04T10:58:27.023Z",
+      "checkedAtUtc": "2026-12-07T03:09:32.655Z",
       "pageTitle": "EEC Award Winners 2026 - Energy Efficiency Council",
       "dateSignals": [
         "27 May 2026"
@@ -185,7 +185,7 @@
       "changed": false,
       "firstScan": false,
       "hash": "3e5040355124b9e5b83f31433955591750376cb02be30291e9efe03bab01a76b",
-      "checkedAtUtc": "2026-12-04T10:58:28.226Z",
+      "checkedAtUtc": "2026-12-07T03:09:33.765Z",
       "pageTitle": "About Awards - Banksia Foundation",
       "dateSignals": []
     },
@@ -202,10 +202,10 @@
       "source": "https://www.telstra.com.au/small-business/best-of-business-awards",
       "ok": true,
       "status": 200,
-      "changed": true,
+      "changed": false,
       "firstScan": false,
       "hash": "23221e294262016268ba2fa85c3bab2742c20b0f20613b85f16232916e7c2876",
-      "checkedAtUtc": "2026-12-04T10:58:29.121Z",
+      "checkedAtUtc": "2026-12-07T03:09:35.506Z",
       "pageTitle": "Telstra Best of Business Awards | Telstra",
       "dateSignals": []
     },
@@ -222,10 +222,10 @@
       "source": "https://www.championawards.com.au/business/terms-and-conditions",
       "ok": true,
       "status": 200,
-      "changed": true,
+      "changed": false,
       "firstScan": false,
       "hash": "def5a83655d6f8dd0ce0c2dba29498274939b90ecdc8216f468bcdbf1554dafe",
-      "checkedAtUtc": "2026-12-04T10:58:29.493Z",
+      "checkedAtUtc": "2026-12-07T03:09:35.963Z",
       "pageTitle": "Business Champions - Precedent Productions",
       "dateSignals": []
     },
@@ -245,7 +245,7 @@
       "changed": false,
       "firstScan": false,
       "hash": "ae0b26c68939e8214056c2517af3b5091f1c674c8aef5f1e1fbab7804a78829b",
-      "checkedAtUtc": "2026-12-04T10:58:31.062Z",
+      "checkedAtUtc": "2026-12-07T03:09:37.328Z",
       "pageTitle": "Just a moment...",
       "dateSignals": []
     },
@@ -265,7 +265,7 @@
       "changed": false,
       "firstScan": false,
       "hash": "733b4ce7ebdcd61b007610f7fc8c3dde5ca2c4cb14413b65d4d584a9b011aa29",
-      "checkedAtUtc": "2026-12-04T10:58:31.674Z",
+      "checkedAtUtc": "2026-12-07T03:09:37.614Z",
       "pageTitle": "Clean Energy Council Awards | Clean Energy Council",
       "dateSignals": [
         "26 Oct 2026",
@@ -290,7 +290,7 @@
       "changed": false,
       "firstScan": false,
       "hash": "1aee0155bc57fc3ebec5f57f66cb740d731b043cdfc0069f5893f68fdfacb262",
-      "checkedAtUtc": "2026-12-04T10:58:32.930Z",
+      "checkedAtUtc": "2026-12-07T03:09:38.956Z",
       "pageTitle": "Women's Champions - Precedent Productions",
       "dateSignals": []
     },
@@ -310,7 +310,7 @@
       "changed": false,
       "firstScan": false,
       "hash": "ab40e414a4eab67db463f4cfc119a0a383fe30c67acc894f558d6bd4d04aa806",
-      "checkedAtUtc": "2026-12-04T10:58:34.368Z",
+      "checkedAtUtc": "2026-12-07T03:09:40.185Z",
       "pageTitle": "Page not found | AIRAH Awards",
       "dateSignals": []
     },
@@ -330,7 +330,7 @@
       "changed": false,
       "firstScan": false,
       "hash": "ae0b26c68939e8214056c2517af3b5091f1c674c8aef5f1e1fbab7804a78829b",
-      "checkedAtUtc": "2026-12-04T10:58:35.493Z",
+      "checkedAtUtc": "2026-12-07T03:09:41.262Z",
       "pageTitle": "Just a moment...",
       "dateSignals": []
     },
@@ -350,7 +350,7 @@
       "changed": false,
       "firstScan": false,
       "hash": "5e1af95b02bc213b8688ba96b2fdf1371749a85c04c8a6ca196b297f028ffcd6",
-      "checkedAtUtc": "2026-12-04T10:58:35.746Z",
+      "checkedAtUtc": "2026-12-07T03:09:41.554Z",
       "pageTitle": "Entry | AusMumpreneur",
       "dateSignals": [
         "10 July 2026",
@@ -377,7 +377,7 @@
       "changed": false,
       "firstScan": false,
       "hash": "d671e8a839ab0eb1eee13c710fc8a892b8819739b0f57426b5eb3acf438dacf9",
-      "checkedAtUtc": "2026-12-04T10:58:39.700Z",
+      "checkedAtUtc": "2026-12-07T03:09:43.810Z",
       "pageTitle": "Entry Requirements &#8211; Australian Ladies in Business Initiative Awards",
       "dateSignals": []
     },
@@ -397,7 +397,7 @@
       "changed": false,
       "firstScan": false,
       "hash": "e568e989c079c3a0cf120dad7fcb9cee293516e818de23ca95f2d1174a4ed8fd",
-      "checkedAtUtc": "2026-12-04T10:58:41.262Z",
+      "checkedAtUtc": "2026-12-07T03:09:45.281Z",
       "pageTitle": "Excellence Awards 2026: People Awards entry handbook | Engineers Australia",
       "dateSignals": []
     }
