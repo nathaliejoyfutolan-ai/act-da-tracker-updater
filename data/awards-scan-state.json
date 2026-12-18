@@ -1,95 +1,95 @@
 {
-  "generatedAtUtc": "2026-12-14T09:55:11.785Z",
+  "generatedAtUtc": "2026-12-18T01:18:09.943Z",
   "pages": {
     "https://www.climatechoices.act.gov.au/events-news/news/nominations-are-now-open-for-the-2026-bluebell-sustainable-business-awards": {
       "hash": "ae0b26c68939e8214056c2517af3b5091f1c674c8aef5f1e1fbab7804a78829b",
       "status": 403,
-      "checkedAtUtc": "2026-12-14T09:54:53.757Z"
+      "checkedAtUtc": "2026-12-18T01:17:50.800Z"
     },
     "https://www.cwb.org.au/awards/": {
       "hash": "9182873e9836fb6e485fc956b98520e8563cbc050089ff9fa3c756151a5d46e1",
       "status": 200,
-      "checkedAtUtc": "2026-12-14T09:54:54.140Z"
+      "checkedAtUtc": "2026-12-18T01:17:51.293Z"
     },
     "https://www.championawards.com.au/trades/categories": {
-      "hash": "dfb21d40ad8023ddaa6b1e5304f875988d134b8af76f6fe019a3f261b8e1a22c",
+      "hash": "87e0b63549d1343bf406d494432b7c6a04b98bbe5f6048427da381a78c6366ae",
       "status": 200,
-      "checkedAtUtc": "2026-12-14T09:54:55.039Z"
+      "checkedAtUtc": "2026-12-18T01:17:52.101Z"
     },
     "https://womeninindustry.com.au/nominations/": {
-      "hash": "c684e4daf3ecc0e9a8ada30e4991c42a069dfacbf6e5f1930c2612bd9c6575a3",
+      "hash": "531a8d1f50890bb3f4a7fb4cc8494636183055b14173bd4e643206b9c43dcc0a",
       "status": 200,
-      "checkedAtUtc": "2026-12-14T09:54:55.882Z"
+      "checkedAtUtc": "2026-12-18T01:17:53.579Z"
     },
     "https://awards.airah.org.au/2026-award-categories/": {
-      "hash": "7f4d9a2bad980fb515c8adb05012d5756530348dda803de8849377349cacb99d",
+      "hash": "94ade1b31b0c92ae5fcbd1ece7960641c4c700356a88a62d95b46322e7eb7309",
       "status": 200,
-      "checkedAtUtc": "2026-12-14T09:54:56.774Z"
+      "checkedAtUtc": "2026-12-18T01:17:54.453Z"
     },
     "https://www.engineersaustralia.org.au/publications/excellence-awards-2026-people-awards-entry-handbook": {
-      "hash": "e568e989c079c3a0cf120dad7fcb9cee293516e818de23ca95f2d1174a4ed8fd",
+      "hash": "ce74116294edf9b1ee8db0febfe99877f691d3d18b48af49ba62eaa61a0feda3",
       "status": 200,
-      "checkedAtUtc": "2026-12-14T09:55:10.914Z"
+      "checkedAtUtc": "2026-12-18T01:18:09.121Z"
     },
     "https://smartenergy.org.au/smart-energy-excellence-awards-2026-celebrates-industry-leaders-at-gala-dinner-in-sydney/": {
-      "hash": "0583b2df1730b595fde838bfa334447b5a8317090e1d268b64370816bb3c4971",
+      "hash": "9b501673ef11203e6ae6ab2721140947a6fb63737d46a83637166a4b030b46ec",
       "status": 200,
-      "checkedAtUtc": "2026-12-14T09:54:58.540Z"
+      "checkedAtUtc": "2026-12-18T01:17:57.054Z"
     },
     "https://eec.org.au/events/eec-award-winners-2026-draft/": {
-      "hash": "ab1560fe2de14719e441e63192968fcf221553363345611b3887c374e6a9b73e",
+      "hash": "8c291d03f3fbea3ab2cb6cf403f9a2aa5a832bbf4ab633361a1e70e8d5d6a80e",
       "status": 200,
-      "checkedAtUtc": "2026-12-14T09:54:58.708Z"
+      "checkedAtUtc": "2026-12-18T01:17:58.300Z"
     },
     "https://banksiafdn.com/about-awards/": {
-      "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "status": 202,
-      "checkedAtUtc": "2026-12-14T09:54:59.619Z"
+      "hash": "3e5040355124b9e5b83f31433955591750376cb02be30291e9efe03bab01a76b",
+      "status": 200,
+      "checkedAtUtc": "2026-12-18T01:17:59.077Z"
     },
     "https://www.telstra.com.au/small-business/best-of-business-awards": {
-      "hash": "23221e294262016268ba2fa85c3bab2742c20b0f20613b85f16232916e7c2876",
+      "hash": "21711dbcd3ca20944f50d4d37d96a539204c246e135b69456183efe44ed79c8a",
       "status": 200,
-      "checkedAtUtc": "2026-12-14T09:55:00.379Z"
+      "checkedAtUtc": "2026-12-18T01:18:00.007Z"
     },
     "https://www.championawards.com.au/business/terms-and-conditions": {
-      "hash": "def5a83655d6f8dd0ce0c2dba29498274939b90ecdc8216f468bcdbf1554dafe",
+      "hash": "9526f083c1f69e198e2843bfa0d26174be70687f9b58ce6640fa88b098e875c1",
       "status": 200,
-      "checkedAtUtc": "2026-12-14T09:55:00.431Z"
+      "checkedAtUtc": "2026-12-18T01:18:00.453Z"
     },
     "https://www.act.gov.au/community/honours-and-awards/act-womens-awards-and-honour-roll": {
       "hash": "ae0b26c68939e8214056c2517af3b5091f1c674c8aef5f1e1fbab7804a78829b",
       "status": 403,
-      "checkedAtUtc": "2026-12-14T09:55:02.172Z"
+      "checkedAtUtc": "2026-12-18T01:18:01.370Z"
     },
     "https://cleanenergycouncil.org.au/events/awards": {
       "hash": "733b4ce7ebdcd61b007610f7fc8c3dde5ca2c4cb14413b65d4d584a9b011aa29",
       "status": 200,
-      "checkedAtUtc": "2026-12-14T09:55:02.480Z"
+      "checkedAtUtc": "2026-12-18T01:18:01.632Z"
     },
     "https://www.championawards.com.au/womens/terms-and-conditions": {
       "hash": "1aee0155bc57fc3ebec5f57f66cb740d731b043cdfc0069f5893f68fdfacb262",
       "status": 200,
-      "checkedAtUtc": "2026-12-14T09:55:03.664Z"
+      "checkedAtUtc": "2026-12-18T01:18:02.814Z"
     },
     "https://awards.airah.org.au/towards-net-zero-competition/": {
-      "hash": "7ef1c72e489ebd5bd3109089a783462fcffac821d46501f230bf3d1979124493",
+      "hash": "05bcf7245e263291a595d49afcb66ca0236867ee5a398a67bb230792179d55fa",
       "status": 404,
-      "checkedAtUtc": "2026-12-14T09:55:05.154Z"
+      "checkedAtUtc": "2026-12-18T01:18:04.303Z"
     },
     "https://www.act.gov.au/community/honours-and-awards/multicultural-awards": {
       "hash": "ae0b26c68939e8214056c2517af3b5091f1c674c8aef5f1e1fbab7804a78829b",
       "status": 403,
-      "checkedAtUtc": "2026-12-14T09:55:06.261Z"
+      "checkedAtUtc": "2026-12-18T01:18:05.322Z"
     },
     "https://ausmumpreneur.com/entry/": {
       "hash": "5e1af95b02bc213b8688ba96b2fdf1371749a85c04c8a6ca196b297f028ffcd6",
       "status": 200,
-      "checkedAtUtc": "2026-12-14T09:55:06.287Z"
+      "checkedAtUtc": "2026-12-18T01:18:05.572Z"
     },
     "https://alibiawards.com.au/entry-requirements/": {
       "hash": "70fbedec7a335c3829a41aaa9ecd463e263ae9f99011020ba2133bfd5454363f",
       "status": 200,
-      "checkedAtUtc": "2026-12-14T09:55:09.906Z"
+      "checkedAtUtc": "2026-12-18T01:18:08.084Z"
     }
   }
 }
